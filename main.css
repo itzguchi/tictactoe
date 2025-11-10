@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background-color: burlywood;
+  font-family: 'Arial';
+  
+  font-weight: bold;
+  color: burlywood;
+
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  padding: 10px;
+  background-color:indianred;
+  align-items: center;
+}
+
+.night {
+  backdrop-filter: brightness(.5);
+}
+
+main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+  padding: 10px;
+  flex-grow: 1;
+}
+
+h1 {
+  font-size: 2rem;
+  text-align: center;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  border-radius: 0;
+  border: burlywood 2px solid;
+  background-color: transparent;
+  color: inherit;
+  padding: 10px;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: burlywood;
+  color: black;
+}
+
+section {
+  display: grid;
+  align-content: center;
+  justify-content: center;
+  flex-grow: 1;
+}
+
+div {
+  border: 5px solid black;
+  outline: 5px solid black;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 50px;
+}
+
+.blue {
+  background-color: darkslateblue;
+}
+
+.blue::before {
+  content: "X";
+}
+
+.red {
+  background-color: crimson;
+}
+
+.red::before {
+  content: "O";
+}
